@@ -7,6 +7,8 @@
         <meta name="keywords" content="Saper, Gra">
         <meta name="author" content="Maciej Ryś">
         <link rel="stylesheet" href="style.css">
+        <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/p5.sound@0.4.2/dist/p5.sound.min.js"></script>
         <title>Saper</title>
     </head>
     <body>
@@ -350,6 +352,12 @@
                     <input type="submit" value="Opublikuj komentarz">
                 </form>
             </section>
+
+            <section id="sekcja-canvas">
+                <h2>Generatywna identyfikacja</h2>
+                <div id="canvas-container">
+                </div>
+            </section>
         </main>
 
         <footer id="stopka">
@@ -358,5 +366,6 @@
         <script src="script/slider.js"></script>
         <script src="script/zmiena-motywu.js"></script>
         <script src="script/ukrywanie-menu.js"></script>
+        <script src="script/generatywna-identyfikacja.js"></script>
     </body>
 </html>

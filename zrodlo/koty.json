@@ -1,0 +1,39 @@
+{
+    "koty": [
+            {
+            "imie": "Mruczek",
+            "wiek": 3,
+            "waga": 4,
+            "kolor": "rudy",
+            "posilki": 1
+        },
+            {
+            "imie": "Luna",
+            "wiek": 7,
+            "waga": 6,
+            "kolor": "czarny",
+            "posilki": 2
+        },
+            {
+            "imie": "Filemon",
+            "wiek": 1,
+            "waga": 3,
+            "kolor": "szary",
+            "posilki": 0
+        },
+        {
+            "imie": "Burek",
+            "wiek": 5,
+            "waga": 5,
+            "kolor": "bialy",
+            "posilki": 1
+        },
+            {
+            "imie": "Puszek",
+            "wiek": 4,
+            "waga": 5,
+            "kolor": "rudy",
+            "posilki": 2
+        }
+]
+}
