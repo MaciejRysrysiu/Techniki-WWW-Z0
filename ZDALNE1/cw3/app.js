@@ -43,3 +43,28 @@ function render(){
     }
 }
 render()
+
+//cw3
+const formularz = document.querySelector('#formularz')
+
+formularz.addEventListener('submit', (e) => {
+    e.preventDefault()
+    const fd = new FormData(formularz)
+    const nazwa = fd.get('nazwa').trim()
+    const gracze = Number(fd.get('gracze'))
+
+    const blad = document.querySelector('#blad')
+    if(nazwa.length < 3){
+        blad.textContent = "Nazwa Gry musi zawierać przynajmniej 3 znaki"
+        return;
+    }
+    if(gracze < 1 | gracze > 8){
+        blad.textContent = "W gre może zagrać przynajmniej jeden gracz i maksymalnie może zagrać 8 graczy"
+        return;
+    }
+    stan.elementy.push({nazwa: (nazwa), gracz: (gracze), wypozyczenia: 0})
+    blad.textContent = ''
+    formularz.reset()
+    formularz.elements.nazwa.focus()
+    render()
+})

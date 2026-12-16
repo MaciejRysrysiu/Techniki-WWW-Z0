@@ -6,6 +6,16 @@
         <style>.max {background: #111; color: #fff;}</style>
     </head>
     <body>
+        <form id="formularz" novalidate>
+            <label>Nazwa
+                <input name="nazwa" type="text">
+            </label>
+            <label>Liczba Graczy
+                <input name="gracze" type="number">
+            </label>
+            <button type="submit">Dodaj</button>
+            <p id="blad" aria-live="polite"></p>
+        </form>
         <h1>Katalog</h1>
         <p id="licznik"></p>
         <button id="odwroc" type="button">Odwróć kolejność</button>

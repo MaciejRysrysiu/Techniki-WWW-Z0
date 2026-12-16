@@ -1,0 +1,4 @@
+ćw1: Ponieważ obsługa warunków znajduje się w funkcji render. Jest to również dobra praktyka w programowania w którym tylko jedna funkcja wyświetla warość.
+ćw2: textContent jest funkcja, która przekazuje tekst niezwracajac uwagi tagi html i inne wałsności, Za to innerHTML to funkcja przekazujaca text w html. Więc przekazanie tagu img do innerHTML przekaze na strone zdjęcie, a textContent przekaze suchy text tagu img.
+ćw3: po usunieciu e.preventDefault() Dodanie nowej gry do listy spowoduje dodanie elementu do tablicy i odświeżenie strony, ponieważ odświeżenie strony spowoduje wczytanie/załadowanie strony od poczatku, czytajac tylko to co znajduje sie w plikach a nie odczytania wczesniejszych wartosci w pamieci.
+ćw4: zapisujemy stan filtru do stan, ponieważ zapisujemy stan.elementy.filter() zapisujemy do kopii. Po dodaniu nowej gry dodalibyśmy nowa gre to kopii stanu. Spowodowało by przy nastepnym zastosowaniu filtru znikniecie wcześniej dodanej gry.

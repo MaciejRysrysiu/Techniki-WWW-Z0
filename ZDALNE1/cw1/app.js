@@ -10,19 +10,16 @@ info = document.querySelector('#info')
 
 plus.addEventListener('click', () => {
     stan.licznik += 5
-    wartosc.textContent = stan.licznik
     render()
 })
 
 minus.addEventListener('click', () => {
     stan.licznik -= 5
-    wartosc.textContent = stan.licznik
     render()
 })
 
 zeruj.addEventListener('click', () => {
     stan.licznik = 0
-    wartosc.textContent = stan.licznik
     render()
 })
 
@@ -43,5 +40,6 @@ function render(){
         minus.disabled = false
         zeruj.disabled = false
     }
+    wartosc.textContent = stan.licznik
 }
 render()
