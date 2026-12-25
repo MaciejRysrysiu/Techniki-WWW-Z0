@@ -1,0 +1,1 @@
+export const stan = {ksiazki: null, odwrocone: false, status: 'ladowanue', blad: '', adres: 'dane.json'}

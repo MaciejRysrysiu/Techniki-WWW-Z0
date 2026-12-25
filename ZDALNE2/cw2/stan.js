@@ -1,0 +1,1 @@
+export const stan = {ksiazki: null, odwrocone: false}
